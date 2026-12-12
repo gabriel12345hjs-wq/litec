@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LITEC | Grupo de Pesquisa IFSC</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --azul: #123b63;
+            --azul-escuro: #09243d;
+            --destaque: #28a8df;
+            --claro: #f4f7fa;
+            --texto: #263445;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: var(--texto);
+            line-height: 1.7;
+        }
+
+        header {
+            background: var(--azul-escuro);
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .logo span {
+            color: var(--destaque);
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: var(--destaque);
+        }
+
+        .inicio {
+            min-height: 580px;
+            padding: 100px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: linear-gradient(
+                120deg,
+                #09243d,
+                #164e79
+            );
+            color: white;
+        }
+
+        .inicio h1 {
+            font-size: clamp(40px, 6vw, 65px);
+            max-width: 750px;
+            line-height: 1.2;
+        }
+
+        .inicio h1 span {
+            color: #50c5f5;
+        }
+
+        .inicio p {
+            max-width: 650px;
+            margin: 25px 0;
+            color: #dceaf5;
+            font-size: 18px;
+        }
+
+        .botao {
+            background: var(--destaque);
+            color: white;
+            text-decoration: none;
+            padding: 13px 25px;
+            border-radius: 5px;
+            width: fit-content;
+            font-weight: bold;
+        }
+
+        .botao:hover {
+            background: #1688ba;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .titulo {
+            color: var(--azul);
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .sobre p {
+            max-width: 850px;
+            margin-bottom: 15px;
+        }
+
+        .pesquisa {
+            background: var(--claro);
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 9px;
+            border: 1px solid #e0e8ef;
+            box-shadow: 0 4px 15px #00000008;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--destaque);
+        }
+
+        .card h3 {
+            color: var(--azul);
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #586777;
+        }
+
+        .projetos {
+            background: white;
+        }
+
+        .integrantes {
+            background: var(--claro);
+        }
+
+        .contato {
+            text-align: center;
+            background: var(--azul);
+            color: white;
+        }
+
+        .contato .titulo {
+            color: white;
+        }
+
+        .contato p {
+            margin-bottom: 25px;
+        }
+
+        footer {
+            background: var(--azul-escuro);
+            color: #d0dce7;
+            text-align: center;
+            padding: 30px 10%;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #50c5f5;
+            text-decoration: none;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 12px;
+            }
+
+            section {
+                padding: 60px 7%;
+            }
+
+            .inicio {
+                min-height: 500px;
+                padding: 70px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">LITEC<span>.</span></div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#pesquisa">Pesquisas</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#integrantes">Integrantes</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="inicio" id="inicio">
+
+        <h1>
+            Conhecimento, pesquisa e
+            <span>inovação.</span>
+        </h1>
+
+        <p>
+            Bem-vindo ao LITEC, grupo de pesquisa
+            vinculado ao Instituto Federal de Santa
+            Catarina (IFSC).
+        </p>
+
+        <a href="#sobre" class="botao">
+            Conheça o grupo
+        </a>
+
+    </section>
+
+    <section class="sobre" id="sobre">
+
+        <h2 class="titulo">Sobre o LITEC</h2>
+
+        <p>
+            O LITEC é um grupo de pesquisa vinculado ao
+            Instituto Federal de Santa Catarina (IFSC).
+        </p>
+
+        <p>
+            Este espaço tem como objetivo apresentar
+            as atividades, pesquisas, projetos e
+            integrantes do grupo, aproximando a
+            comunidade acadêmica da produção científica.
+        </p>
+
+        <p>
+            Aqui você poderá acompanhar nossas iniciativas,
+            conhecer nossas pesquisas e descobrir as
+            contribuições do grupo para a sociedade.
+        </p>
+
+    </section>
+
+    <section class="pesquisa" id="pesquisa">
+
+        <h2 class="titulo">Linhas de pesquisa</h2>
+
+        <p>
+            Conheça as áreas de investigação e estudo
+            desenvolvidas pelo grupo.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Pesquisa 01</h3>
+                <p>
+                    Descrição da primeira linha de pesquisa.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Pesquisa 02</h3>
+                <p>
+                    Descrição da segunda linha de pesquisa.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Pesquisa 03</h3>
+                <p>
+                    Descrição da terceira linha de pesquisa.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="projetos" id="projetos">
+
+        <h2 class="titulo">Projetos</h2>
+
+        <p>
+            Conheça os projetos desenvolvidos e as
+            iniciativas de pesquisa do LITEC.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Projeto em destaque</h3>
+                <p>
+                    Adicione aqui a apresentação de um
+                    projeto desenvolvido pelo grupo.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Novas iniciativas</h3>
+                <p>
+                    Apresente pesquisas e iniciativas
+                    em andamento.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="integrantes" id="integrantes">
+
+        <h2 class="titulo">Nossa equipe</h2>
+
+        <p>
+            Conheça os pesquisadores, professores
+            e estudantes que fazem parte do LITEC.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Coordenação</h3>
+                <p>
+                    Nome do coordenador ou coordenadora.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Pesquisadores</h3>
+                <p>
+                    Informações sobre os pesquisadores.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Estudantes</h3>
+                <p>
+                    Informações sobre os estudantes participantes.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="contato" id="contato">
+
+        <h2 class="titulo">Entre em contato</h2>
+
+        <p>
+            Quer conhecer melhor o trabalho do LITEC?
+            Entre em contato conosco.
+        </p>
+
+        <a href="mailto:contato@exemplo.com" class="botao">
+            Enviar e-mail
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <p>
+        LITEC | Grupo de Pesquisa
+    </p>
+
+    <p>
+        Instituto Federal de Santa Catarina - IFSC
+    </p>
+
+    <p>
+        © 2026 - Todos os direitos reservados.
+    </p>
+
+</footer>
+
+</body>
+</html>
